@@ -1,1 +1,15 @@
-# Profile
+# Hi, I'm Raaghav
+
+I lead information security compliance, with a background in cloud auditing, technology risk and Linux engineering. I'm interested in turning audit work into code: repeatable tests, traceable evidence and findings people can act on.
+
+**What I work on**
+
+- ISO/IEC 27001:2022, TISAX and SOC 2 audits, from control evaluation to remediation
+- AWS and Azure security, using NIST 800-53 and CIS Benchmarks
+- AI governance, and human-reviewed AI tools for GRC work
+
+**Featured project**
+
+- [cloud-control-tester](https://github.com/rgsharma17/cloud-control-tester): tests AWS evidence against NIST 800-53 and ISO 27001 controls and writes audit-style findings. Python and Bash.
+
+**Certifications:** CISSP, CISA, Microsoft Azure Fundamentals (AZ-900)
