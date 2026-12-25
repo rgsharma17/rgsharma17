@@ -8,8 +8,9 @@ I lead information security compliance, with a background in cloud auditing, tec
 - AWS and Azure security, using NIST 800-53 and CIS Benchmarks
 - AI governance, and human-reviewed AI tools for GRC work
 
-**Featured project**
+**Featured projects**
 
 - [cloud-control-tester](https://github.com/rgsharma17/cloud-control-tester): tests AWS evidence against NIST 800-53 and ISO 27001 controls and writes audit-style findings. Python and Bash.
+- [phishing-email-analyzer](https://github.com/rgsharma17/phishing-email-analyzer): explains the phishing warning signs in a saved email, with evidence and MITRE ATT&CK references. Python.
 
 **Certifications:** CISSP, CISA, Microsoft Azure Fundamentals (AZ-900)
